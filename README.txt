@@ -1,0 +1,1 @@
+Static client demo. No real payments, data collection or authentication. Upload entire archive to static hosting. Game images are illustrative references; confirm rights before commercial launch. PWA requires HTTPS. Do not treat this demo as production security.
